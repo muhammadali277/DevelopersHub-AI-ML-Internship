@@ -39,6 +39,7 @@ This task focuses on predicting house prices using property-related features suc
 
 ## Repository Structure
 
+```text
 DevelopersHub_AI_ML_Internship/
 │
 ├── Task_1_Iris_EDA/
@@ -54,6 +55,7 @@ DevelopersHub_AI_ML_Internship/
     ├── house_price_prediction.ipynb
     ├── data.csv
     └── README.md
+```
 
 ## Author
 
